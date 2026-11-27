@@ -1,5 +1,6 @@
 
 # Rota Segura — Sistema de Locação de Veículos
+nome:fabio henrique zanca pereira
 
 Projeto acadêmico desenvolvido em **Java 17+**, com interface gráfica **Swing** e organização em camadas. O projeto pode ser importado no Eclipse e as telas podem ser inspecionadas pelo WindowBuilder.
 
@@ -133,12 +134,5 @@ Configure `ROTA_SEGURA_DB_USER` e `ROTA_SEGURA_DB_PASSWORD`; para iniciar a apli
 - [Roteiro para apresentação](docs/ROTEIRO_DE_APRESENTACAO.md)
 - [Histórico de alterações](ALTERACOES_DESTA_VERSAO.md)
 
-## Reiniciar os dados
 
-Para apagar os registros MySQL de clientes, veiculos e contratos, consulte
-[`database/RESETAR_BANCO.sql`](database/RESETAR_BANCO.sql) e siga
-[`docs/REINICIAR_SISTEMA.md`](docs/REINICIAR_SISTEMA.md). O script SQL exige
-execucao manual no MySQL Workbench. Esta distribuicao foi limpa dos arquivos
-locais `.dat` e comprovantes de exemplo.
-=======
 
