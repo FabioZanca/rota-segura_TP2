@@ -1,3 +1,4 @@
+
 # Rota Segura — Sistema de Locação de Veículos
 
 Projeto acadêmico desenvolvido em **Java 17+**, com interface gráfica **Swing** e organização em camadas. O projeto pode ser importado no Eclipse e as telas podem ser inspecionadas pelo WindowBuilder.
@@ -139,3 +140,5 @@ Para apagar os registros MySQL de clientes, veiculos e contratos, consulte
 [`docs/REINICIAR_SISTEMA.md`](docs/REINICIAR_SISTEMA.md). O script SQL exige
 execucao manual no MySQL Workbench. Esta distribuicao foi limpa dos arquivos
 locais `.dat` e comprovantes de exemplo.
+=======
+
